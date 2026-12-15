@@ -1,0 +1,28 @@
+	.file	"main.c"
+	.text
+	.local	bench_data
+	.comm	bench_data,524288,32
+	.local	bench_sink
+	.comm	bench_sink,8,8
+	.section	.rodata
+	.align 8
+.LC0:
+	.string	"Array sizes: %zu %zu %zu. Values before initialization are indeterminate.\n"
+	.align 8
+.LC1:
+	.string	"First values after initialization: %d %d %.1f\n"
+.LC2:
+	.string	"ca"
+.LC3:
+	.string	"  %s size=%zu\n"
+.LC4:
+	.string	"sa"
+.LC5:
+	.string	"ia"
+.LC6:
+	.string	"ua"
+	.text
+	.type	array_demo, @function
+array_demo:
+.LFB0:
+	.cfi_startproc

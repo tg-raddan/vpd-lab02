@@ -1,0 +1,36 @@
+===== -O0 run 1 =====
+for passes=4513 values=591527936 hr=3.000632
+while passes=4423 values=579731456 hr=3.000045
+do-while passes=4376 values=573571072 hr=3.000445
+wall=9 cpu=8.961432 hr=9.001146 checksum=0e008bdc30000000
+completed=0x3F bits=00111111 ALL
+===== -O0 run 2 =====
+for passes=4722 values=618921984 hr=3.000279
+while passes=4494 values=589037568 hr=3.000525
+do-while passes=4451 values=583401472 hr=3.000279
+wall=9 cpu=8.997427 hr=9.001110 checksum=6ab0270d1dc40000
+completed=0x3F bits=00111111 ALL
+===== -O0 run 3 =====
+for passes=4861 values=637140992 hr=3.000537
+while passes=4404 values=577241088 hr=3.000495
+do-while passes=4485 values=587857920 hr=3.000535
+wall=9 cpu=9.000446 hr=9.001590 checksum=d12193e999a80000
+completed=0x3F bits=00111111 ALL
+===== -O2 run 1 =====
+for passes=14709 values=1927938048 hr=3.000232
+while passes=14444 values=1893203968 hr=3.000238
+do-while passes=14735 values=1931345920 hr=3.000092
+wall=9 cpu=8.997757 hr=9.000583 checksum=b5c2430ece400000
+completed=0x3F bits=00111111 ALL
+===== -O2 run 2 =====
+for passes=14460 values=1895301120 hr=3.000188
+while passes=14607 values=1914568704 hr=3.000078
+do-while passes=14462 values=1895563264 hr=3.000074
+wall=9 cpu=8.999271 hr=9.000364 checksum=9d1e21c72b9c0000
+completed=0x3F bits=00111111 ALL
+===== -O2 run 3 =====
+for passes=14416 values=1889533952 hr=3.000128
+while passes=14504 values=1901068288 hr=3.000065
+do-while passes=14655 values=1920860160 hr=3.000119
+wall=9 cpu=8.997806 hr=9.000335 checksum=b5f370dd3ad40000
+completed=0x3F bits=00111111 ALL

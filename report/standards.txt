@@ -1,0 +1,30 @@
+===== c90 =====
+__STDC_VERSION__=199000
+C99: long long and bool are not available
+C99: mixed declarations are not used
+C11: _Static_assert is not available
+C23: not selected
+===== c99 =====
+__STDC_VERSION__=199901
+C99: long long value=1, bool true=1
+C99: mixed declaration value=7
+C11: _Static_assert is not available
+C23: not selected
+===== c11 =====
+__STDC_VERSION__=201112
+C99: long long value=1, bool true=1
+C99: mixed declaration value=7
+C11: _Static_assert accepted
+C23: not selected
+===== c17 =====
+__STDC_VERSION__=201710
+C99: long long value=1, bool true=1
+C99: mixed declaration value=7
+C11: _Static_assert accepted
+C23: not selected
+===== c23 =====
+__STDC_VERSION__=202311
+C99: long long value=1, bool true=1
+C99: mixed declaration value=7
+C11: _Static_assert accepted
+C23: auto inference=42

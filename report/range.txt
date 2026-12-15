@@ -1,0 +1,2 @@
+[cpp] range-based for sum=15
+[cpp] C-style for sum=15

@@ -1,0 +1,7 @@
+feature                      c90     c99     c11     c17     c23
+for declaration               no     yes     yes     yes     yes
+long long                     no     yes     yes     yes     yes
+static assertion              no      no     yes     yes     yes
+binary literal                no      no      no      no     yes
+auto inference                no      no      no      no     yes
+reserved word                 no      no      no      no      no

@@ -1,0 +1,56 @@
+===== C =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: C | Control: 3952
+===== C++ =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: C++ | Control: 3952
+===== Python =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Python | Control: 3952
+Words in student_name_en: 3
+===== JavaScript =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: JavaScript | Control: 3952
+Length of student_name_en: 25
+===== TypeScript =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: TypeScript | Control: 3952
+===== Java =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Java | Control: 3952
+===== C sharp =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: C# | Control: 3952
+===== F sharp =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: F# | Control: 3952
+Word lengths in student_name_en: 7, 6, 10 (sum = 23, count = 3)
+===== Go =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Go | Control: 3952
+===== Rust =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Rust | Control: 3952
+student_id = М3О-103БВ-26/13
+===== Bash =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Bash | Control: 3952
+Words in student_name_en: 3, characters: 25
+===== Prolog =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group М3О-103БВ-26!
+Привет, 3952! Это Леонтьев Максим Семенович, номер 13, группа М3О-103БВ-26!
+Student ID: М3О-103БВ-26/13 | Language: Prolog | Control: 3952
+Group membership rule confirmed for М3О-103БВ-26.
+===== Assembler =====
+Hello to 3952 from Leontev Maksim Semenovich, number 13, group M3O-103BV-26!

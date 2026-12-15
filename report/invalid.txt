@@ -1,0 +1,16 @@
+Laboratory work 2: C17 basics, bit register, timing
+Compiler: 15.2.0
+__STDC_VERSION__=201710
+int=4 double=8 bits in uint8_t=8
+Array sizes: 304 100 200. Values before initialization are indeterminate.
+First values after initialization: 0 0 0.0
+MAI304  ca size=6
+MAI304  sa size=12
+MAI304  ia size=24
+MAI304  ua size=48
+304 = 460 oct = 130 hex. Address 0x7ffe65d3e0fc
+AAA	BBB
+firstSECOND
+one length=3 size=8
+quote: "C" and slash: \
+int, unsigned, double: Invalid input. Expected e.g. -7 304 2.5
